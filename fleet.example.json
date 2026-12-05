@@ -1,0 +1,1 @@
+[{"host":"apm-prod","url":"http://apm-prod.example.com:9090"},{"build":"182800","host":"apm-staging"},{"host":"apm-local","local_dir":"/opt/ManageEngine/AppManager"}]
